@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import type { MDXComponents } from "mdx/types";
 import Link from "next/link";
 import { Callout } from "@/components/mdx/callout";
